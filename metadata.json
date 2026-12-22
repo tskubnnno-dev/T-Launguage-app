@@ -1,0 +1,6 @@
+{
+  "name": "T LANGUAGE",
+  "description": "Bilingual Mongolian-English sign language avatar for your smartphone home screen.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

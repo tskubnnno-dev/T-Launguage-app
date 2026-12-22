@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', 'Manrope', system-ui, sans-serif;
+    --font-sans: 'Manrope', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+    /* T LANGUAGE — Forest Green, Crisp White, Subtle Gold */
+    --tl-canvas: #f5f7f5;
+    --tl-surface: #ffffff;
+    --tl-surface-elevated: #edf2ee;
+    --tl-surface-muted: #ebf0ec;
+    --tl-border: #d5dfd7;
+    --tl-border-strong: #adc0b2;
+    --tl-text-primary: #10251b;
+    --tl-text-secondary: #2c4639;
+    --tl-text-muted: #4f675b;
+    --tl-primary: #164631;
+    --tl-primary-hover: #1e5b40;
+    --tl-primary-ink: #ffffff;
+    --tl-accent: #164631;
+    --tl-accent-strong: #164631;
+    --tl-accent-ink: #ffffff;
+    --tl-gold: #c19a3e;
+    --tl-gold-text: #7c5d18;
+    --tl-gold-soft: #f9f3e4;
+    --tl-gold-border: #e1cf9f;
+    --tl-success: #166534;
+    --tl-warning: #92400e;
+    --tl-danger: #b91c1c;
+  }
+
+  html.high-contrast {
+    --tl-canvas: #ffffff;
+    --tl-surface: #ffffff;
+    --tl-surface-elevated: #edf3ef;
+    --tl-surface-muted: #e7efe9;
+    --tl-border: #2c4c3c;
+    --tl-border-strong: #0e2e20;
+    --tl-text-primary: #06140d;
+    --tl-text-secondary: #0f261b;
+    --tl-text-muted: #243c30;
+    --tl-primary: #0b3322;
+    --tl-primary-hover: #134a32;
+    --tl-gold: #8c6511;
+    --tl-gold-text: #654807;
+    --tl-gold-border: #8c6511;
+  }
+
+  html {
+    background-color: var(--tl-canvas);
+    color: var(--tl-text-primary);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--tl-canvas);
+    color: var(--tl-text-primary);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  button:not(:disabled), a[href] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--tl-gold);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

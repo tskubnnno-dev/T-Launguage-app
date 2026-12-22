@@ -1,0 +1,55 @@
+{
+  "datasetNotice": "Demo bilingual phrase & gesture mapping for prototype demonstration. Connect a certified Mongolian Sign Language (MSL) linguistic corpus before clinical or educational deployment.",
+  "phrases": [
+    {
+      "id": "hello_how_are_you",
+      "english": "Hello! How are you?",
+      "mongolian": "Сайн байна уу? Та сайн байна уу?",
+      "glossSequence": ["HELLO (WAVE)", "YOU (POINT)", "GOOD / WELL", "QUESTION (BROW LIFT)"],
+      "widgetGestureId": "greeting_wave",
+      "widgetPostureHint": "Open palm raised beside shoulder, warm smile",
+      "verificationStatus": "demo_unverified",
+      "durationSec": 4.2
+    },
+    {
+      "id": "thank_you",
+      "english": "Thank you very much.",
+      "mongolian": "Маш их баярлалаа.",
+      "glossSequence": ["THANK YOU (CHIN TO FORWARD)", "VERY MUCH (EMPHASIS)"],
+      "widgetGestureId": "gratitude_chin",
+      "widgetPostureHint": "Flat hand extending gently forward from chin",
+      "verificationStatus": "demo_unverified",
+      "durationSec": 3.4
+    },
+    {
+      "id": "good_morning",
+      "english": "Good morning! Have a bright day.",
+      "mongolian": "Өглөөний мэнд! Өдрийг сайхан өнгөрүүлээрэй.",
+      "glossSequence": ["MORNING (RISING SUN ARC)", "GOOD / BRIGHT"],
+      "widgetGestureId": "morning_rise",
+      "widgetPostureHint": "Right forearm rising in gentle morning arc",
+      "verificationStatus": "demo_unverified",
+      "durationSec": 3.8
+    },
+    {
+      "id": "nice_to_meet_you",
+      "english": "Nice to meet you.",
+      "mongolian": "Тантай танилцсандаа таатай байна.",
+      "glossSequence": ["NICE / PLEASED", "MEET (TWO HANDS TOGETHER)", "YOU"],
+      "widgetGestureId": "meet_together",
+      "widgetPostureHint": "Both index fingers meeting at center chest",
+      "verificationStatus": "demo_unverified",
+      "durationSec": 4.0
+    },
+    {
+      "id": "please_help",
+      "english": "Can you help me, please?",
+      "mongolian": "Надад туслаач, гуйж байна?",
+      "glossSequence": ["HELP (PALM SUPPORT)", "ME (SELF)", "QUESTION"],
+      "widgetGestureId": "help_support",
+      "widgetPostureHint": "Closed hand resting on supportive open palm",
+      "verificationStatus": "demo_unverified",
+      "durationSec": 3.8
+    }
+  ]
+}

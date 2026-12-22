@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TLanguageWidgetSyncPayload",
+  "description": "Synchronized state shared between the T LANGUAGE host app, iOS WidgetKit App Group UserDefaults, and Android Jetpack Glance SharedPreferences.",
+  "type": "object",
+  "required": [
+    "selectedAvatar",
+    "activePhraseId",
+    "englishText",
+    "mongolianText",
+    "widgetGestureId",
+    "verificationStatus",
+    "deepLinkUrl",
+    "updatedAtIso"
+  ],
+  "properties": {
+    "selectedAvatar": { "type": "string", "enum": ["male", "female"] },
+    "activePhraseId": { "type": "string" },
+    "englishText": { "type": "string" },
+    "mongolianText": { "type": "string" },
+    "widgetGestureId": { "type": "string" },
+    "verificationStatus": { "type": "string", "enum": ["demo_unverified", "verified"] },
+    "deepLinkUrl": { "type": "string", "example": "tlanguage://avatar?phrase=hello_how_are_you" },
+    "updatedAtIso": { "type": "string", "format": "date-time" }
+  }
+}
